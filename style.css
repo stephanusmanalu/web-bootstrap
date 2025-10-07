@@ -1,229 +1,110 @@
-/* ======================= Navbar ======================= */
-.navbar-brand img {
-    border-radius: 50%;
-    transition: transform 0.3s ease;
-}
-.navbar-brand img:hover {
-    transform: scale(1.1);
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
 }
 .navbar-nav .nav-link {
-    margin-left: 15px;
-    font-weight: 500;
-    transition: color 0.3s ease;
+  color: #fff !important;
+  transition: color 0.3s ease;
 }
-.navbar-nav .nav-link:hover {
-    color: #ff9800;
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
 }
-
-#about-seven-summits h2 {
-  font-weight: 700;
-  font-size: 2.2rem;
-  margin-bottom: 20px;
-}
-#about-seven-summits p {
-  color: #333;
+.navbar-toggler {
+  border: none;
 }
 
-/* ======================= Hero Section ======================= */
-.hero {
-    position: relative;
-    height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Saat menu collapse di layar kecil */
+@media (max-width: 990px) {
+  .navbar-collapse {
+    background-color: #212529;
     text-align: center;
-    overflow: hidden;
+    padding: 10px 0;
+  }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
 }
 .hero-video {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: 1;
-    filter: brightness(0.6);
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
 }
 .hero-content {
-    position: relative;
-    z-index: 2;
-    color: white;
+  position: relative;
+  z-index: 2;
 }
 .hero h1 {
-    font-weight: 700;
-    font-size: 3rem;
-    margin-bottom: 15px;
-    text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+  font-size: 3rem;
+  font-weight: bold;
 }
 .hero p {
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-    text-shadow: 1px 1px 12px rgba(0,0,0,0.6);
-}
-.btn-warning {
-    background-color: #ff9800;
-    border: none;
-    font-weight: 600;
-    padding: 12px 30px;
-}
-.btn-warning:hover {
-    background-color: #e68900;
+  font-size: 1.3rem;
+  margin-bottom: 20px;
 }
 
-/* ======================= Seven Summits ======================= */
-#seven-summits h2 {
-    font-weight: 700;
-    margin-bottom: 40px;
-    font-size: 2.5rem;
+/* Grafik */
+#grafik {
+  scroll-margin-top: 100px;
 }
-#seven-summits .card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-#seven-summits .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
-}
-#seven-summits .card-img-top {
-    height: 200px;
-    object-fit: cover;
+canvas#chartGunung {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
 }
 
-/* ======================= Tips & Trik ======================= */
-#tips h2 {
-    font-weight: 700;
-    font-size: 2.5rem;
-    margin-bottom: 40px;
-    text-align: center;
-}
-#tips .card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    text-align: center;
-    padding: 1rem;
-    height: 100%;
-    border-radius: 0.5rem;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-}
-#tips .card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
-}
-#tips .card i {
-    color: #ff9800;
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
-}
-
-/* ======================= Contact Form ======================= */
-.contact-card {
-    background-color: #fff;
-    border-radius: 15px;
-    padding: 30px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-.contact-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
-}
-.contact-card .form-control {
-    border-radius: 10px;
-    padding: 10px 15px;
-    border: 1px solid #ccc;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-.contact-card .form-control:focus {
-    border-color: #ff9800;
-    box-shadow: 0 0 8px rgba(255,152,0,0.4);
-}
-.contact-card .btn-submit {
-    background-color: #ff9800;
-    border: none;
-    font-weight: 600;
-    padding: 12px 0;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
-}
-.contact-card .btn-submit:hover {
-    background-color: #e68900;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
-}
-
-/* ======================= Footer ======================= */
+/* Footer */
 .footer {
-    background: linear-gradient(135deg, #1f2a38, #1c3a5a);
-    color: #fff;
-    position: relative;
-    z-index: 1;
-    text-align: center;
-}
-.footer p,
-.footer h4 {
-    margin: 0;
+  background-color: #212529;
 }
 .footer-divider {
-    width: 60%;
-    margin: 20px auto;
-    border-top: 1px solid rgba(255,255,255,0.3);
-}
-.social-icons a {
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-.social-icons a:hover {
-    color: #ff9800;
-    transform: scale(1.2);
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin: 1rem auto;
+  width: 50%;
 }
 
-/* ======================= Responsive ======================= */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 2.2rem;
-    }
-    .hero p {
-        font-size: 1.1rem;
-    }
-    .footer h4 {
-        font-size: 1.3rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .hero h1 {
-        font-size: 1.8rem;
-    }
-    .hero p {
-        font-size: 1rem;
-    }
-}
-
-#tips .card i.bi-backpack {
-  font-size: 3rem;       /* Membuat ikon lebih besar */
-  color: #ff7f00;        /* Warna oranye lebih terang */
-}
-
-/* =======================
-   Seven Summits Section
-======================= */
-#seven-summits {
-  background: linear-gradient(135deg, #d0e7ff, #f0f8ff); /* gradasi biru pastel lembut */
-  color: #000;
-}
-
-/* =======================
-   Tips & Trik Section
-======================= */
-#tips {
-  background: linear-gradient(135deg, #f5e6fa, #e6f0ff); /* gradasi ungu muda ke biru lembut */
-  color: #000;
-}
-
-
+/* ===== CONTACT SECTION ===== */
 #contact {
-  background: linear-gradient(to bottom, #f7f0e0, #e8d0a0); /* gradasi krem/oranye lembut */
+  background: linear-gradient(to bottom, #f8f9fa, #e9ecef); /* abu muda gradasi */
 }
 
+#contact .info-card {
+  background-color: #fdfdfd;
+  border: 1px solid #ddd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+#contact .info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
 
-.contact-card {
-  background-color: rgba(255, 255, 255, 0.9); /* card tetap putih transparan */
+#contact .form-control {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+#contact .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13,110,253,0.3);
+}
+
+#contact button {
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#contact button:hover {
+  background-color: #0b5ed7;
+  transform: scale(1.05);
 }
