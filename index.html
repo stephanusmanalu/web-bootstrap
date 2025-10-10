@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seven Summits Indonesia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container-fluid px-3">
+    <!-- Kiri: Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#hero">
+      <img src="img/logo mendaki.jpg" alt="Logo AdventureID" width="40" height="40" class="me-2">
+      AdventureID
+    </a>
+
+    <!-- Tombol Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Kanan: Menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav d-flex align-items-center">
+        <li class="nav-item mx-2"><a class="nav-link active" href="#hero">Home</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#seven-summits">Seven Summits</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#grafik">Grafik</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#tips">Tips & Trik</a></li>
+        <li class="nav-item mx-2"><a class="nav-link" href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header id="hero" class="hero d-flex align-items-center justify-content-center text-center text-white">
+  <video autoplay muted loop class="hero-video">
+    <source src="img/videoMT.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <h1>Seven Summits Indonesia</h1>
+    <p>Jelajahi tujuh gunung tertinggi di Indonesia</p>
+    <a href="#seven-summits" class="btn btn-warning btn-lg">Lihat Gunung</a>
+  </div>
+</header>
+
+<!-- Penjelasan -->
+<section id="home" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Tentang Seven Summits Indonesia</h2>
+    <p class="text-center mx-auto" style="max-width:700px; font-size:1.1rem; line-height:1.7;">
+      Seven Summits Indonesia adalah tujuh gunung tertinggi yang ada di tiap pulau utama di Indonesia. 
+      Pendakian setiap gunung menawarkan tantangan berbeda, mulai dari hutan tropis, tebing terjal, 
+      hingga puncak bersalju atau kaldera luas. 
+    </p>
+    <p class="text-center mx-auto" style="max-width:700px; font-size:1.1rem; line-height:1.7;">
+      Menjelajahi Seven Summits Indonesia membutuhkan persiapan fisik, perlengkapan lengkap, dan pengetahuan tentang jalur pendakian. 
+    </p>
+  </div>
+</section>
+
+<!-- Seven Summits -->
+<section id="seven-summits" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Seven Summits Indonesia</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card h-100"><img src="img/puncak jaya.jpg" class="card-img-top" alt="Puncak Jaya"><div class="card-body"><h5>Puncak Jaya</h5><p>4.884 mdpl, Gunung tertinggi di Indonesia dan Oceania, terletak di Papua. Dikenal juga sebagai Carstensz Pyramid, menjadi salah satu dari “Seven Summits of the World”. Pendakiannya sangat menantang dan membutuhkan keahlian teknis.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/kerinci.jpg" class="card-img-top" alt="Gunung Kerinci"><div class="card-body"><h5>Gunung Kerinci</h5><p>3.805 mdpl, Gunung tertinggi di Sumatra dan gunung berapi tertinggi di Indonesia. Terletak di Taman Nasional Kerinci Seblat, habitat harimau sumatra dan memiliki pemandangan kawah indah.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/rinjani.jpg" class="card-img-top" alt="Gunung Rinjani"><div class="card-body"><h5>Gunung Rinjani</h5><p>3.726 mdpl, Gunung berapi aktif di Lombok, terkenal dengan trek pendakian menantang dan danau kawah Segara Anak yang memukau.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/semeru.jpg" class="card-img-top" alt="Gunung Semeru"><div class="card-body"><h5>Gunung Semeru</h5><p>3.676 mdpl, Gunung tertinggi di Pulau Jawa, populer di kalangan pendaki Indonesia. Dikenal dengan pemandangan kawah Jonggring Saloko dan jalur pendakian via Ranu Kumbolo.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/latimojong.jpg" class="card-img-top" alt="Gunung Latimojong"><div class="card-body"><h5>Gunung Latimojong</h5><p>3.478 mdpl, Gunung tertinggi di Pulau Sulawesi. Jalur pendakiannya melewati hutan hujan tropis yang masih alami dan menantang.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/agung.jpg" class="card-img-top" alt="Gunung Agung"><div class="card-body"><h5>Gunung Agung</h5><p>3.031 mdpl, Gunung tertinggi di Bali, dianggap suci oleh masyarakat Hindu Bali. Pendakian populer untuk menikmati sunrise spektakuler.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><img src="img/tambora.jpg" class="card-img-top" alt="Gunung Tambora"><div class="card-body"><h5>Gunung Tambora</h5><p>2.850 mdpl, Gunung ini terletak di Pulau Sumbawa, Provinsi Nusa Tenggara Barat. Terkenal karena letusan besar tahun 1815 yang mengubah iklim dunia. Memiliki kaldera raksasa dan jalur trekking dengan pemandangan indah.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Grafik ChartJS -->
+<section id="grafik" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-4"> Jumlah Pendaki </h2>
+    <canvas id="chartGunung" style="max-height:400px;"></canvas>
+  </div>
+</section>
+
+<!-- Tips & Trik (semua 9 tips tetap utuh) -->
+<section id="tips" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-5">Tips & Trik Mendaki Gunung</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-heart-pulse-fill fs-1 mb-3 text-warning"></i><h5>Persiapkan Fisik</h5><p>Lakukan latihan rutin sebelum pendakian agar stamina cukup.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-droplet-half fs-1 mb-3 text-primary"></i><h5>Jaga Hidrasi</h5><p>Minum air yang cukup saat pendakian untuk menghindari dehidrasi.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-sun fs-1 mb-3 text-warning"></i><h5>Mulai Pagi Hari</h5><p>Pendakian pagi memberi udara segar dan pemandangan indah.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-map fs-1 mb-3 text-success"></i><h5>Kenali Jalur</h5><p>Pelajari peta jalur dan pos pendakian sebelum berangkat.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-cloud-sun fs-1 mb-3 text-info"></i><h5>Cek Cuaca</h5><p>Pastikan cuaca mendukung agar pendakian aman dan nyaman.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-bag fs-1 mb-3 text-danger"></i><h5>Bawa Peralatan Lengkap</h5><p>Gunakan perlengkapan standar seperti jas hujan, senter, dan jaket hangat.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-tree fs-1 mb-3 text-success"></i><h5>Jaga Alam</h5><p>Jangan buang sampah sembarangan, tetap jaga kebersihan alam.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-people-fill fs-1 mb-3 text-primary"></i><h5>Kerja Sama Tim</h5><p>Selalu bantu teman dan jaga komunikasi selama pendakian.</p></div></div>
+      <div class="col-md-4"><div class="card p-3 h-100 text-center shadow-sm"><i class="bi bi-emoji-smile-fill fs-1 mb-3 text-warning"></i><h5>Nikmati Perjalanan</h5><p>Jangan terburu-buru, nikmati setiap langkah dan pemandangan.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold text-dark">Hubungi Kami</h2>
+    <p class="text-center text-muted mb-5">Ada pertanyaan atau saran? Kirim pesanmu di bawah ini.</p>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Kotak Pesan -->
+      <div class="col-lg-6 col-md-8">
+        <div class="p-4 bg-white shadow-sm rounded">
+          <form id="contactForm">
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Nama Lengkap</label>
+              <input type="text" class="form-control" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Email</label>
+              <input type="email" class="form-control" placeholder="Masukkan email Anda" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Pesan</label>
+              <textarea class="form-control" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-dark px-4">Kirim Pesan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Informasi Kontak -->
+      <div class="col-lg-4 col-md-8">
+        <div class="info-card p-4 rounded shadow-sm">
+          <h5 class="mb-4 text-center text-dark fw-bold">Informasi Kontak</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3 d-flex align-items-center">
+              <i class="bi bi-geo-alt-fill text-primary fs-5 me-3"></i>
+              <span>Jl. Pendakian No. 45, Malang</span>
+            </li>
+            <li class="mb-3 d-flex align-items-center">
+              <i class="bi bi-telephone-fill text-primary fs-5 me-3"></i>
+              <span>+62 812 3456 7890</span>
+            </li>
+            <li class="mb-3 d-flex align-items-center">
+              <i class="bi bi-envelope-fill text-primary fs-5 me-3"></i>
+              <span>adventure.id@gmail.com</span>
+            </li>
+            <li class="d-flex align-items-center">
+              <i class="bi bi-instagram text-primary fs-5 me-3"></i>
+              <a href="#" class="text-decoration-none text-primary">@adventure.id</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer py-4">
+  <div class="container text-center">
+    <p class="text-light mb-0">&copy; 2025 AdventureID. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Smooth scroll untuk menu
+document.querySelectorAll('a.nav-link').forEach(anchor=>{
+  anchor.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(anchor.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+  });
+});
+
+// Highlight menu aktif saat scroll (deklarasi hanya sekali di file)
+const sections = document.querySelectorAll("section,header");
+const navLinks = document.querySelectorAll(".nav-link");
+window.addEventListener("scroll",()=>{
+  let current = "";
+  sections.forEach(section=>{
+    const sectionTop = section.offsetTop - 100;
+    if(window.scrollY >= sectionTop) current = section.getAttribute("id");
+  });
+  navLinks.forEach(link=>{
+    link.classList.remove("active");
+    if(link.getAttribute("href").includes(current)) link.classList.add("active");
+  });
+});
+
+// ====== GRAFIK BARU: Jumlah Pendaki per Tahun ======
+const ctxChart = document.getElementById('chartGunung');
+if(ctxChart){
+  // hancurkan chart lama jika ada (berguna saat live-reload)
+  if(window._chartGunung) window._chartGunung.destroy();
+
+  window._chartGunung = new Chart(ctxChart,{
+    type:'bar',
+    data:{
+      labels:['Puncak Jaya','Kerinci','Rinjani','Semeru','Latimojong','Agung','Tambora'],
+      datasets:[{
+        label:'Jumlah Pendaki Tahun 2023',
+        data:[200,18000,52000,25000,3000,7000,1500],
+        backgroundColor:'#2196f3',
+        borderRadius:8
+      }]
+    },
+    options:{
+      responsive:true,
+      scales:{
+        y:{
+          beginAtZero:true,
+          title:{display:true,text:'Jumlah Pendaki Tahun 2023'}
+        }
+      },
+      plugins:{
+        legend:{display:false},
+        tooltip:{
+          callbacks:{
+            label:(context)=>`${context.parsed.y.toLocaleString()} orang`
+          }
+        }
+      },
+      animation:{duration:1500,easing:'easeOutBounce'}
+    }
+  });
+}
+</script>
+
+</body>
+</html>

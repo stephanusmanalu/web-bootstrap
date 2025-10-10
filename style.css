@@ -1,0 +1,179 @@
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+.navbar-nav .nav-link {
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ffc107 !important;
+}
+.navbar-toggler {
+  border: none;
+}
+@media (max-width: 990px) {
+  .navbar-collapse {
+    background-color: #212529;
+    text-align: center;
+    padding: 10px 0;
+  }
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.hero-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+/* Grafik */
+#grafik {
+  scroll-margin-top: 100px;
+}
+canvas#chartGunung {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+.footer {
+  background-color: #212529;
+}
+
+/* Contact Section */
+#contact {
+  background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+}
+#contact .info-card {
+  background-color: #fdfdfd;
+  border: 1px solid #ddd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#contact .info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+#contact .form-control {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+#contact .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13,110,253,0.3);
+}
+#contact button {
+  border-radius: 6px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+#contact button:hover {
+  background-color: #0b5ed7;
+  transform: scale(1.05);
+}
+
+.quote-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#prev-quote {
+  left: -20px; /* geser ke dalam container */
+}
+
+#next-quote {
+  right: -20px; /* geser ke dalam container */
+}
+
+#quote-text {
+  flex: 1;
+  text-align: center;
+  word-wrap: break-word; /* biar quote panjang tetap di dalam box */
+  padding: 0 50px; /* beri ruang untuk tombol */
+}
+
+.quote-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  cursor: pointer;
+  flex-shrink: 0; /* tombol tidak mengecil saat quote panjang */
+}
+
+.quote-btn {
+  background: transparent; /* transparan, tidak kotak */
+  border: none;            /* hilangkan border */
+  font-size: 24px;         /* ukuran tombol */
+  cursor: pointer;
+  flex-shrink: 0;          /* tombol tidak mengecil */
+  color: #333;             /* bisa diganti warna sesuai keinginan */
+}
+
+.quote-btn:hover {
+  color: #ff9800;          /* warna saat hover */
+}
+
+.quote-btn {
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+  color: #333;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.3s;
+}
+
+.quote-btn:hover {
+  color: #ff9800;
+}
+
+.quote-text {
+  transition: opacity 0.5s ease-in-out; /* efek smooth saat berubah */
+  opacity: 1;
+}
